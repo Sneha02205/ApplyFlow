@@ -1,7 +1,20 @@
 # ApplyFlow — Internship & Job Application Tracker
 
-> **Your job search, organized.**  
-> A full-stack MERN application built for students and fresh graduates to track job and internship applications, manage interviews and deadlines, and analyze job search progress in one structured workspace.
+> **Your job search, organized.**
+
+A full-stack MERN application built for students and fresh graduates to track job and internship applications, manage interviews and deadlines, and analyze job search progress in one structured workspace.
+
+## 🚀 Live Demo
+
+**[Open ApplyFlow](https://client-theta-eight-43.vercel.app/)**
+
+| Component | Link |
+|---|---|
+| Frontend | [Vercel Deployment](https://client-theta-eight-43.vercel.app/) |
+| Backend | [Render Deployment](https://applyflow-vem7.onrender.com/) |
+| API Health Check | [Check API Status](https://applyflow-vem7.onrender.com/api/health) |
+
+**Tech Stack:** React · Node.js · Express · MongoDB Atlas
 
 ---
 
@@ -174,11 +187,20 @@ ApplyFlow/
 
 Add captured screenshots from your local or deployed instance under `docs/screenshots/` before final submission:
 
-- `Landing Page` — *(add screenshot)*
-- `Dashboard & Analytics` — *(add screenshot)*
-- `My Applications (Desktop & Mobile)` — *(add screenshot)*
-- `Application Details & Edit Modal` — *(add screenshot)*
-- `Schedule Calendar` — *(add screenshot)*
+- `Landing Page` —
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/a991582d-a572-4a5d-b848-a2c7fd270305" />
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/83a340a5-cdde-494a-b5d1-7fa26f142d53" />
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/efe66371-1305-4ca0-9e72-ca8c15a0a5b3" />
+  
+- `Dashboard & Analytics` —
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/381430d8-35db-44db-b937-548060616218" />
+
+- `My Applications (Desktop)` —
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/100b9837-b6dc-4a64-983d-b148f641fb08" />
+  
+- `Schedule Calendar` —
+  <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/106aac0e-2159-44c5-83a7-8aa2a3c8feb6" />
+
 
 ## 8. Local Setup Instructions
 
